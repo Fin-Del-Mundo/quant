@@ -1,0 +1,14 @@
+# Python 依赖包
+# 用于数据下载和处理
+
+# 数据源
+akshare>=1.12.0        # AKShare - 免费开源财经数据接口
+tushare>=1.2.89        # Tushare - 需要注册获取 token
+
+# 数据处理
+pandas>=2.0.0          # 数据分析
+numpy>=1.24.0          # 数值计算
+
+# 可选：数据可视化
+matplotlib>=3.7.0      # 绘图
+mplfinance>=0.12.0     # 金融图表

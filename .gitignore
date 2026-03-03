@@ -1,0 +1,34 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Conan
+.conan2/
+conan.lock
+CMakeUserPresets.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.so
+*.a
+*.dylib
+*.exe
+
+# Logs
+*.log
+logs/
+
+# Data files
+data/
+*.csv
+*.db
+
+# Config (may contain sensitive info)
+config/local_*.json

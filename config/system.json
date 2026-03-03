@@ -1,0 +1,14 @@
+{
+  "system": {
+    "thread_num": 4,
+    "log_level": "INFO",
+    "log_dir": "./logs"
+  },
+  "market_data": {
+    "queue_size": 4096
+  },
+  "risk": {
+    "max_position_ratio": 0.3,
+    "max_single_order_ratio": 0.1
+  }
+}
